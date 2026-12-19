@@ -9,3 +9,4 @@ This directory contains basic shell scripting projects completed as part of the 
 - 2-listmorefiles: Displays the current directory contents, including hidden files, in a long format.
 - 3-back: Changes the working directory to the previous one.
 - 4-lists: Lists all files (including hidden ones) in the current directory, parent directory, and /boot in long format.
+- 5-copy_html: Copies HTML files from the current directory to the parent directory if they do not exist or are newer.
